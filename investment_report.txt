@@ -1,0 +1,14 @@
+ADVANCED STOCK PORTFOLIO REPORT
+====================================================
+Date & Time : 02-06-2026 18:50:15
+
+TXN1001 | INFOSYS | Qty:6 | Invested:$900 | Profit:$81.0
+TXN1002 | TATA | Qty:5 | Invested:$2000 | Profit:$180.0
+TXN1003 | GOOGLE | Qty:3 | Invested:$420 | Profit:$29.4
+TXN1004 | APPLE | Qty:4 | Invested:$720 | Profit:$57.6
+TXN1005 | META | Qty:2 | Invested:$620 | Profit:$31.0
+----------------------------------------------------
+Total Shares Purchased : 20
+Total Investment       : $4660
+Expected Total Profit  : $379.0
+Remaining Budget       : $595340.0
